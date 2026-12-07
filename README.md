@@ -2,6 +2,10 @@
 
 # Laravel Go US Privacy Notices
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-us-privacy-notices?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-notices/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-us-privacy-notices/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-us-privacy-notices/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-us-privacy-notices?style=flat-square)](LICENSE.md)
+
 US state privacy notices for [Laravel for Go](https://go.laravel.com): register each processing purpose with the [laravel-go-us-privacy](https://github.com/jeffersongoncalves/laravel-go-us-privacy) models it uses, and get everything the privacy notice must disclose under the state laws: the categories of personal data, the purposes, the categories shared with third parties and those third parties, whether you sell personal data or use it for targeted advertising or profiling, the sensitive data you process, and how consumers exercise their rights and appeal. `PrivacyNotice` and `PrivacyChoices` render them in English or Spanish; `us-privacy:notices` prints them and warns which links you must post.
 
 Go port of [jeffersongoncalves/laravel-us-privacy-notices](https://github.com/jeffersongoncalves/laravel-us-privacy-notices).
